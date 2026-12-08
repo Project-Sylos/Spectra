@@ -9,7 +9,7 @@ import (
 	"sync"
 	"time"
 
-	"codeberg.org/Sylos/Spectra/internal/types"
+	"github.com/Project-Sylos/Spectra/internal/types"
 )
 
 // rateMiddleware tracks fixed-window call/byte usage and exponential backoff state.

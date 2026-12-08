@@ -4,7 +4,7 @@ import (
 	"encoding/json"
 	"net/http"
 
-	"codeberg.org/Sylos/Spectra/internal/types"
+	"github.com/Project-Sylos/Spectra/internal/types"
 )
 
 // BaseHandler provides common functionality for all API handlers

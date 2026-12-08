@@ -4,7 +4,7 @@
 package sdk
 
 import (
-	"codeberg.org/Sylos/Spectra/internal/chaos"
+	"github.com/Project-Sylos/Spectra/internal/chaos"
 )
 
 // RateLimitedError is returned when Spectra chaos rate limiting rejects a request.

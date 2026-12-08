@@ -6,8 +6,8 @@ import (
 	"strings"
 	"testing"
 
-	"codeberg.org/Sylos/Spectra/internal/spectrafs/models"
-	"codeberg.org/Sylos/Spectra/internal/types"
+	"github.com/Project-Sylos/Spectra/internal/spectrafs/models"
+	"github.com/Project-Sylos/Spectra/internal/types"
 )
 
 func testConfig() *types.Config {

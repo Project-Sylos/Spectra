@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"net/http"
 
-	"codeberg.org/Sylos/Spectra/sdk"
+	"github.com/Project-Sylos/Spectra/sdk"
 	"github.com/go-chi/chi/v5"
 )
 

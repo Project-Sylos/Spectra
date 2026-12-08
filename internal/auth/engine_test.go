@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	"codeberg.org/Sylos/Spectra/internal/types"
+	"github.com/Project-Sylos/Spectra/internal/types"
 )
 
 func TestIssueAndValidate(t *testing.T) {

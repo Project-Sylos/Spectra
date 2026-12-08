@@ -10,10 +10,10 @@ import (
 	"syscall"
 	"time"
 
-	"codeberg.org/Sylos/Spectra/internal/api"
-	"codeberg.org/Sylos/Spectra/internal/config"
-	"codeberg.org/Sylos/Spectra/internal/types"
-	"codeberg.org/Sylos/Spectra/sdk"
+	"github.com/Project-Sylos/Spectra/internal/api"
+	"github.com/Project-Sylos/Spectra/internal/config"
+	"github.com/Project-Sylos/Spectra/internal/types"
+	"github.com/Project-Sylos/Spectra/sdk"
 )
 
 // Options configures the mount manager.

@@ -10,8 +10,8 @@ import (
 	"strings"
 	"time"
 
-	"codeberg.org/Sylos/Spectra/internal/types"
-	"codeberg.org/Sylos/Spectra/sdk"
+	"github.com/Project-Sylos/Spectra/internal/types"
+	"github.com/Project-Sylos/Spectra/sdk"
 )
 
 // HTTPBackend implements Backend over the Spectra REST API.

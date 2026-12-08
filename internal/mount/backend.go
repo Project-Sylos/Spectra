@@ -4,8 +4,8 @@ import (
 	"errors"
 	"fmt"
 
-	"codeberg.org/Sylos/Spectra/internal/types"
-	"codeberg.org/Sylos/Spectra/internal/utils"
+	"github.com/Project-Sylos/Spectra/internal/types"
+	"github.com/Project-Sylos/Spectra/internal/utils"
 )
 
 // ErrNotExist is returned when a node does not exist in the bound world.

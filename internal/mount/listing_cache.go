@@ -7,7 +7,7 @@ import (
 	"sync"
 	"time"
 
-	"codeberg.org/Sylos/Spectra/internal/types"
+	"github.com/Project-Sylos/Spectra/internal/types"
 )
 
 // listingCacheTTL covers ReadDir, readdirplus lookups, and the immediate Lstat

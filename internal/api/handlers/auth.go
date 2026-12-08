@@ -4,7 +4,7 @@ import (
 	"encoding/json"
 	"net/http"
 
-	"codeberg.org/Sylos/Spectra/sdk"
+	"github.com/Project-Sylos/Spectra/sdk"
 )
 
 // AuthHandler serves token issue/refresh endpoints.

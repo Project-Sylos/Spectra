@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"os"
 
-	"codeberg.org/Sylos/Spectra/internal/mount"
+	"github.com/Project-Sylos/Spectra/internal/mount"
 )
 
 func main() {

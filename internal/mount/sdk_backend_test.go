@@ -7,8 +7,8 @@ import (
 	"path/filepath"
 	"testing"
 
-	"codeberg.org/Sylos/Spectra/internal/types"
-	"codeberg.org/Sylos/Spectra/sdk"
+	"github.com/Project-Sylos/Spectra/internal/types"
+	"github.com/Project-Sylos/Spectra/sdk"
 )
 
 func writeTestConfig(t *testing.T) string {

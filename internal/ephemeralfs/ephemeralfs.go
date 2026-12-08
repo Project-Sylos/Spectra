@@ -8,10 +8,10 @@ import (
 	"strings"
 	"time"
 
-	"codeberg.org/Sylos/Spectra/internal/generator"
-	"codeberg.org/Sylos/Spectra/internal/spectrafs/models"
-	"codeberg.org/Sylos/Spectra/internal/types"
-	"codeberg.org/Sylos/Spectra/internal/utils"
+	"github.com/Project-Sylos/Spectra/internal/generator"
+	"github.com/Project-Sylos/Spectra/internal/spectrafs/models"
+	"github.com/Project-Sylos/Spectra/internal/types"
+	"github.com/Project-Sylos/Spectra/internal/utils"
 )
 
 // EphemeralFS is a stateless, deterministic filesystem emulator.

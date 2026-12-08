@@ -5,11 +5,11 @@ import (
 	"fmt"
 	"net/http"
 
-	apimodels "codeberg.org/Sylos/Spectra/internal/api/models"
-	"codeberg.org/Sylos/Spectra/internal/chaos"
-	spectrafsmodels "codeberg.org/Sylos/Spectra/internal/spectrafs/models"
-	"codeberg.org/Sylos/Spectra/internal/types"
-	"codeberg.org/Sylos/Spectra/sdk"
+	apimodels "github.com/Project-Sylos/Spectra/internal/api/models"
+	"github.com/Project-Sylos/Spectra/internal/chaos"
+	spectrafsmodels "github.com/Project-Sylos/Spectra/internal/spectrafs/models"
+	"github.com/Project-Sylos/Spectra/internal/types"
+	"github.com/Project-Sylos/Spectra/sdk"
 	"github.com/go-chi/chi/v5"
 )
 type ItemHandler struct {

@@ -3,7 +3,7 @@ package mount
 import (
 	"testing"
 
-	"codeberg.org/Sylos/Spectra/internal/types"
+	"github.com/Project-Sylos/Spectra/internal/types"
 )
 
 func TestResolveMounts_FromConfig(t *testing.T) {

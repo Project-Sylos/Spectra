@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"log"
 
-	"codeberg.org/Sylos/Spectra/sdk"
+	"github.com/Project-Sylos/Spectra/sdk"
 )
 
 func main() {

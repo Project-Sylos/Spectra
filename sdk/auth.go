@@ -3,7 +3,7 @@ package sdk
 import (
 	"time"
 
-	"codeberg.org/Sylos/Spectra/internal/auth"
+	"github.com/Project-Sylos/Spectra/internal/auth"
 )
 
 // TokenPair is the credential set returned by IssueTokens / RefreshAccessToken.

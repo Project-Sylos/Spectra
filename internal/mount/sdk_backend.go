@@ -4,9 +4,9 @@ import (
 	"fmt"
 	"strings"
 
-	"codeberg.org/Sylos/Spectra/internal/spectrafs/models"
-	"codeberg.org/Sylos/Spectra/internal/types"
-	"codeberg.org/Sylos/Spectra/sdk"
+	"github.com/Project-Sylos/Spectra/internal/spectrafs/models"
+	"github.com/Project-Sylos/Spectra/internal/types"
+	"github.com/Project-Sylos/Spectra/sdk"
 )
 
 // SDKBackend implements Backend using an in-process sdk.SpectraFS instance.

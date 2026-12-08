@@ -6,7 +6,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"codeberg.org/Sylos/Spectra/sdk"
+	"github.com/Project-Sylos/Spectra/sdk"
 )
 
 func writeAuthConfig(t *testing.T, authEnabled bool, ttl int64) string {

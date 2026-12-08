@@ -8,8 +8,8 @@ import (
 	"net/http"
 	"strings"
 
-	"codeberg.org/Sylos/Spectra/internal/auth"
-	"codeberg.org/Sylos/Spectra/internal/types"
+	"github.com/Project-Sylos/Spectra/internal/auth"
+	"github.com/Project-Sylos/Spectra/internal/types"
 )
 
 type authWorldKey struct{}

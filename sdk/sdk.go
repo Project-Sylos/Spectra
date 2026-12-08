@@ -4,13 +4,13 @@ import (
 	"fmt"
 	"io/fs"
 
-	"codeberg.org/Sylos/Spectra/internal/auth"
-	"codeberg.org/Sylos/Spectra/internal/chaos"
-	"codeberg.org/Sylos/Spectra/internal/config"
-	"codeberg.org/Sylos/Spectra/internal/ephemeralfs"
-	"codeberg.org/Sylos/Spectra/internal/spectrafs"
-	"codeberg.org/Sylos/Spectra/internal/spectrafs/models"
-	"codeberg.org/Sylos/Spectra/internal/types"
+	"github.com/Project-Sylos/Spectra/internal/auth"
+	"github.com/Project-Sylos/Spectra/internal/chaos"
+	"github.com/Project-Sylos/Spectra/internal/config"
+	"github.com/Project-Sylos/Spectra/internal/ephemeralfs"
+	"github.com/Project-Sylos/Spectra/internal/spectrafs"
+	"github.com/Project-Sylos/Spectra/internal/spectrafs/models"
+	"github.com/Project-Sylos/Spectra/internal/types"
 )
 
 // fsInterface defines the common interface for both persistent and ephemeral implementations

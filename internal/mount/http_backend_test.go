@@ -6,9 +6,9 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"codeberg.org/Sylos/Spectra/internal/api"
-	"codeberg.org/Sylos/Spectra/internal/types"
-	"codeberg.org/Sylos/Spectra/sdk"
+	"github.com/Project-Sylos/Spectra/internal/api"
+	"github.com/Project-Sylos/Spectra/internal/types"
+	"github.com/Project-Sylos/Spectra/sdk"
 )
 
 func startTestAPIServer(t *testing.T) (*httptest.Server, *sdk.SpectraFS) {

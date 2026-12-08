@@ -6,7 +6,7 @@ import (
 	"sort"
 	"strings"
 
-	"codeberg.org/Sylos/Spectra/internal/types"
+	"github.com/Project-Sylos/Spectra/internal/types"
 )
 
 // ResolvedMount maps a world name to an absolute mount path.

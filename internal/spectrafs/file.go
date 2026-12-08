@@ -4,7 +4,7 @@ import (
 	"io"
 	"io/fs"
 
-	"codeberg.org/Sylos/Spectra/internal/types"
+	"github.com/Project-Sylos/Spectra/internal/types"
 )
 
 // spectraFile implements fs.File for regular files
